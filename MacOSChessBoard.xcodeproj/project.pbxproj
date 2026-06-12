@@ -1,0 +1,932 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		830B9C5F2FDC5DFD005FF768 /* MacOSChessBoard.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 830B9C552FDC5DFD005FF768 /* MacOSChessBoard.framework */; };
+		830B9C6F2FDC5E29005FF768 /* ChessKit in Frameworks */ = {isa = PBXBuildFile; productRef = 830B9C6E2FDC5E29005FF768 /* ChessKit */; };
+		830B9C722FDC5E5F005FF768 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 830B9C712FDC5E5F005FF768 /* SnapKit */; };
+		830B9CC82FDC5FD4005FF768 /* MacOSChessBoard.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 830B9C552FDC5DFD005FF768 /* MacOSChessBoard.framework */; };
+		830B9CC92FDC5FD4005FF768 /* MacOSChessBoard.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 830B9C552FDC5DFD005FF768 /* MacOSChessBoard.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		830B9C602FDC5DFD005FF768 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 830B9C4C2FDC5DFD005FF768 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 830B9C542FDC5DFD005FF768;
+			remoteInfo = MacOSChessBoard;
+		};
+		830B9CAD2FDC5FA7005FF768 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 830B9C4C2FDC5DFD005FF768 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 830B9C9C2FDC5FA5005FF768;
+			remoteInfo = MacOSChessApp;
+		};
+		830B9CB72FDC5FA7005FF768 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 830B9C4C2FDC5DFD005FF768 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 830B9C9C2FDC5FA5005FF768;
+			remoteInfo = MacOSChessApp;
+		};
+		830B9CCA2FDC5FD4005FF768 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 830B9C4C2FDC5DFD005FF768 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 830B9C542FDC5DFD005FF768;
+			remoteInfo = MacOSChessBoard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		830B9CCC2FDC5FD4005FF768 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				830B9CC92FDC5FD4005FF768 /* MacOSChessBoard.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		830B9C552FDC5DFD005FF768 /* MacOSChessBoard.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MacOSChessBoard.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		830B9C5E2FDC5DFD005FF768 /* MacOSChessBoardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacOSChessBoardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		830B9C9D2FDC5FA5005FF768 /* MacOSChessApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacOSChessApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		830B9CAC2FDC5FA7005FF768 /* MacOSChessAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacOSChessAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		830B9CB62FDC5FA7005FF768 /* MacOSChessAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacOSChessAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		830B9C572FDC5DFD005FF768 /* MacOSChessBoard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacOSChessBoard;
+			sourceTree = "<group>";
+		};
+		830B9C622FDC5DFD005FF768 /* MacOSChessBoardTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacOSChessBoardTests;
+			sourceTree = "<group>";
+		};
+		830B9C9E2FDC5FA5005FF768 /* MacOSChessApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacOSChessApp;
+			sourceTree = "<group>";
+		};
+		830B9CAF2FDC5FA7005FF768 /* MacOSChessAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacOSChessAppTests;
+			sourceTree = "<group>";
+		};
+		830B9CB92FDC5FA7005FF768 /* MacOSChessAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacOSChessAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		830B9C522FDC5DFD005FF768 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				830B9C6F2FDC5E29005FF768 /* ChessKit in Frameworks */,
+				830B9C722FDC5E5F005FF768 /* SnapKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9C5B2FDC5DFD005FF768 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				830B9C5F2FDC5DFD005FF768 /* MacOSChessBoard.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9C9A2FDC5FA5005FF768 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				830B9CC82FDC5FD4005FF768 /* MacOSChessBoard.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9CA92FDC5FA7005FF768 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9CB32FDC5FA7005FF768 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		830B9C4B2FDC5DFD005FF768 = {
+			isa = PBXGroup;
+			children = (
+				830B9C572FDC5DFD005FF768 /* MacOSChessBoard */,
+				830B9C622FDC5DFD005FF768 /* MacOSChessBoardTests */,
+				830B9C9E2FDC5FA5005FF768 /* MacOSChessApp */,
+				830B9CAF2FDC5FA7005FF768 /* MacOSChessAppTests */,
+				830B9CB92FDC5FA7005FF768 /* MacOSChessAppUITests */,
+				830B9CC72FDC5FD4005FF768 /* Frameworks */,
+				830B9C562FDC5DFD005FF768 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		830B9C562FDC5DFD005FF768 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				830B9C552FDC5DFD005FF768 /* MacOSChessBoard.framework */,
+				830B9C5E2FDC5DFD005FF768 /* MacOSChessBoardTests.xctest */,
+				830B9C9D2FDC5FA5005FF768 /* MacOSChessApp.app */,
+				830B9CAC2FDC5FA7005FF768 /* MacOSChessAppTests.xctest */,
+				830B9CB62FDC5FA7005FF768 /* MacOSChessAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		830B9CC72FDC5FD4005FF768 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		830B9C502FDC5DFD005FF768 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		830B9C542FDC5DFD005FF768 /* MacOSChessBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 830B9C672FDC5DFD005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessBoard" */;
+			buildPhases = (
+				830B9C502FDC5DFD005FF768 /* Headers */,
+				830B9C512FDC5DFD005FF768 /* Sources */,
+				830B9C522FDC5DFD005FF768 /* Frameworks */,
+				830B9C532FDC5DFD005FF768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				830B9C572FDC5DFD005FF768 /* MacOSChessBoard */,
+			);
+			name = MacOSChessBoard;
+			packageProductDependencies = (
+				830B9C6E2FDC5E29005FF768 /* ChessKit */,
+				830B9C712FDC5E5F005FF768 /* SnapKit */,
+			);
+			productName = MacOSChessBoard;
+			productReference = 830B9C552FDC5DFD005FF768 /* MacOSChessBoard.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		830B9C5D2FDC5DFD005FF768 /* MacOSChessBoardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 830B9C6A2FDC5DFD005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessBoardTests" */;
+			buildPhases = (
+				830B9C5A2FDC5DFD005FF768 /* Sources */,
+				830B9C5B2FDC5DFD005FF768 /* Frameworks */,
+				830B9C5C2FDC5DFD005FF768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				830B9C612FDC5DFD005FF768 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				830B9C622FDC5DFD005FF768 /* MacOSChessBoardTests */,
+			);
+			name = MacOSChessBoardTests;
+			packageProductDependencies = (
+			);
+			productName = MacOSChessBoardTests;
+			productReference = 830B9C5E2FDC5DFD005FF768 /* MacOSChessBoardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		830B9C9C2FDC5FA5005FF768 /* MacOSChessApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 830B9CBE2FDC5FA7005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessApp" */;
+			buildPhases = (
+				830B9C992FDC5FA5005FF768 /* Sources */,
+				830B9C9A2FDC5FA5005FF768 /* Frameworks */,
+				830B9C9B2FDC5FA5005FF768 /* Resources */,
+				830B9CCC2FDC5FD4005FF768 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				830B9CCB2FDC5FD4005FF768 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				830B9C9E2FDC5FA5005FF768 /* MacOSChessApp */,
+			);
+			name = MacOSChessApp;
+			packageProductDependencies = (
+			);
+			productName = MacOSChessApp;
+			productReference = 830B9C9D2FDC5FA5005FF768 /* MacOSChessApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		830B9CAB2FDC5FA7005FF768 /* MacOSChessAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 830B9CC12FDC5FA7005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessAppTests" */;
+			buildPhases = (
+				830B9CA82FDC5FA7005FF768 /* Sources */,
+				830B9CA92FDC5FA7005FF768 /* Frameworks */,
+				830B9CAA2FDC5FA7005FF768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				830B9CAE2FDC5FA7005FF768 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				830B9CAF2FDC5FA7005FF768 /* MacOSChessAppTests */,
+			);
+			name = MacOSChessAppTests;
+			packageProductDependencies = (
+			);
+			productName = MacOSChessAppTests;
+			productReference = 830B9CAC2FDC5FA7005FF768 /* MacOSChessAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		830B9CB52FDC5FA7005FF768 /* MacOSChessAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 830B9CC42FDC5FA7005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessAppUITests" */;
+			buildPhases = (
+				830B9CB22FDC5FA7005FF768 /* Sources */,
+				830B9CB32FDC5FA7005FF768 /* Frameworks */,
+				830B9CB42FDC5FA7005FF768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				830B9CB82FDC5FA7005FF768 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				830B9CB92FDC5FA7005FF768 /* MacOSChessAppUITests */,
+			);
+			name = MacOSChessAppUITests;
+			packageProductDependencies = (
+			);
+			productName = MacOSChessAppUITests;
+			productReference = 830B9CB62FDC5FA7005FF768 /* MacOSChessAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		830B9C4C2FDC5DFD005FF768 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					830B9C542FDC5DFD005FF768 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					830B9C5D2FDC5DFD005FF768 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					830B9C9C2FDC5FA5005FF768 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					830B9CAB2FDC5FA7005FF768 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 830B9C9C2FDC5FA5005FF768;
+					};
+					830B9CB52FDC5FA7005FF768 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 830B9C9C2FDC5FA5005FF768;
+					};
+				};
+			};
+			buildConfigurationList = 830B9C4F2FDC5DFD005FF768 /* Build configuration list for PBXProject "MacOSChessBoard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 830B9C4B2FDC5DFD005FF768;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				830B9C6D2FDC5E29005FF768 /* XCRemoteSwiftPackageReference "chesskit-swift" */,
+				830B9C702FDC5E5F005FF768 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 830B9C562FDC5DFD005FF768 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				830B9C542FDC5DFD005FF768 /* MacOSChessBoard */,
+				830B9C5D2FDC5DFD005FF768 /* MacOSChessBoardTests */,
+				830B9C9C2FDC5FA5005FF768 /* MacOSChessApp */,
+				830B9CAB2FDC5FA7005FF768 /* MacOSChessAppTests */,
+				830B9CB52FDC5FA7005FF768 /* MacOSChessAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		830B9C532FDC5DFD005FF768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9C5C2FDC5DFD005FF768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9C9B2FDC5FA5005FF768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9CAA2FDC5FA7005FF768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9CB42FDC5FA7005FF768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		830B9C512FDC5DFD005FF768 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9C5A2FDC5DFD005FF768 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9C992FDC5FA5005FF768 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9CA82FDC5FA7005FF768 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		830B9CB22FDC5FA7005FF768 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		830B9C612FDC5DFD005FF768 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 830B9C542FDC5DFD005FF768 /* MacOSChessBoard */;
+			targetProxy = 830B9C602FDC5DFD005FF768 /* PBXContainerItemProxy */;
+		};
+		830B9CAE2FDC5FA7005FF768 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 830B9C9C2FDC5FA5005FF768 /* MacOSChessApp */;
+			targetProxy = 830B9CAD2FDC5FA7005FF768 /* PBXContainerItemProxy */;
+		};
+		830B9CB82FDC5FA7005FF768 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 830B9C9C2FDC5FA5005FF768 /* MacOSChessApp */;
+			targetProxy = 830B9CB72FDC5FA7005FF768 /* PBXContainerItemProxy */;
+		};
+		830B9CCB2FDC5FD4005FF768 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 830B9C542FDC5DFD005FF768 /* MacOSChessBoard */;
+			targetProxy = 830B9CCA2FDC5FD4005FF768 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		830B9C652FDC5DFD005FF768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		830B9C662FDC5DFD005FF768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		830B9C682FDC5DFD005FF768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessBoard;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		830B9C692FDC5DFD005FF768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessBoard;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		830B9C6B2FDC5DFD005FF768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessBoardTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		830B9C6C2FDC5DFD005FF768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessBoardTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		830B9CBF2FDC5FA7005FF768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		830B9CC02FDC5FA7005FF768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		830B9CC22FDC5FA7005FF768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacOSChessApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacOSChessApp";
+			};
+			name = Debug;
+		};
+		830B9CC32FDC5FA7005FF768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacOSChessApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacOSChessApp";
+			};
+			name = Release;
+		};
+		830B9CC52FDC5FA7005FF768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MacOSChessApp;
+			};
+			name = Debug;
+		};
+		830B9CC62FDC5FA7005FF768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WZB5R9B92Y;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aminfaruq.MacOSChessAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MacOSChessApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		830B9C4F2FDC5DFD005FF768 /* Build configuration list for PBXProject "MacOSChessBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830B9C652FDC5DFD005FF768 /* Debug */,
+				830B9C662FDC5DFD005FF768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		830B9C672FDC5DFD005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830B9C682FDC5DFD005FF768 /* Debug */,
+				830B9C692FDC5DFD005FF768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		830B9C6A2FDC5DFD005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessBoardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830B9C6B2FDC5DFD005FF768 /* Debug */,
+				830B9C6C2FDC5DFD005FF768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		830B9CBE2FDC5FA7005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830B9CBF2FDC5FA7005FF768 /* Debug */,
+				830B9CC02FDC5FA7005FF768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		830B9CC12FDC5FA7005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830B9CC22FDC5FA7005FF768 /* Debug */,
+				830B9CC32FDC5FA7005FF768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		830B9CC42FDC5FA7005FF768 /* Build configuration list for PBXNativeTarget "MacOSChessAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830B9CC52FDC5FA7005FF768 /* Debug */,
+				830B9CC62FDC5FA7005FF768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		830B9C6D2FDC5E29005FF768 /* XCRemoteSwiftPackageReference "chesskit-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/chesskit-app/chesskit-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.17.0;
+			};
+		};
+		830B9C702FDC5E5F005FF768 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		830B9C6E2FDC5E29005FF768 /* ChessKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 830B9C6D2FDC5E29005FF768 /* XCRemoteSwiftPackageReference "chesskit-swift" */;
+			productName = ChessKit;
+		};
+		830B9C712FDC5E5F005FF768 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 830B9C702FDC5E5F005FF768 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 830B9C4C2FDC5DFD005FF768 /* Project object */;
+}
